@@ -1,0 +1,32 @@
+PedeAgora — Landing (site estático)
+====================================
+
+COMO PUBLICAR (Vercel):
+- É um site estático puro (HTML + imagens). Não precisa build.
+- Suba a pasta inteira no projeto da Vercel (ou conecte o repositório).
+- Não há package.json nem node_modules — é só arquivo estático.
+
+ARQUIVOS:
+- index.html ............ a página inteira (HTML + CSS + JS embutidos)
+- og.png ................ imagem de preview do WhatsApp/redes (1200x630)
+- favicon-96x96.png ..... favicon
+- apple-touch-icon.png .. ícone iPhone (salvar na tela)
+- web-app-manifest-*.png  ícones do PWA (192 e 512)
+- manifest.json ......... PWA (site instalável)
+- robots.txt ............ indexação DESATIVADA (ver abaixo)
+- telas/ ................ screenshots reais do app (galeria "Veja por dentro")
+
+SEO / INDEXAÇÃO (hoje DESATIVADA, opção A):
+- robots.txt tem "Disallow: /" e o index.html tem <meta robots noindex>.
+- O preview do WhatsApp (Open Graph) CONTINUA funcionando normalmente.
+- PARA LIGAR nos buscadores quando o site for oficial:
+    1) em robots.txt: troque "Disallow: /" por "Allow: /"
+    2) em index.html: remova a linha <meta name="robots" content="noindex, nofollow">
+
+LINKS USADOS:
+- WhatsApp: 5518991449814
+- Painel admin: https://admin.pedeagora.ia.br
+- Lojas exemplo (subdomínios): saledoce / real-racao / delicias-da-ana .pedeagora.ia.br
+
+PENDÊNCIAS (quando quiser):
+- Trocar telas/ por novos prints se o app mudar (manter dados de cliente borrados).

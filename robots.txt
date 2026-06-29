@@ -1,0 +1,4 @@
+# Indexação desativada temporariamente.
+# Para liberar nos buscadores: troque "Disallow: /" por "Allow: /".
+User-agent: *
+Disallow: /

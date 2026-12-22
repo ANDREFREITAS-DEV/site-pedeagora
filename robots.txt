@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://pedeagora.ia.br/sitemap.xml
